@@ -10,7 +10,7 @@ I'm finishing my M.Sc. in Information Systems at the Karlsruhe Institute of Tech
 *Temporal Propagation of Interactive Corrections for Cardiac Cine-MRI Segmentation.* If a clinician fixes a segmentation in one frame of the heartbeat, how far can that fix carry through the rest?
 
 **Wearables · [EarStreAM](https://github.com/LiliVanilli/app)**
-A meditation app that reads heart rate and HRV from in-ear sensors and adapts to your stress level. I built the app. [Paper](https://arxiv.org/abs/2609.19127) · Best Demo Award, UbiComp 2026
+A meditation app that reads heart rate and HRV from in-ear sensors and adapts to your stress level. I co-developed the EarStreAM app. [Paper](https://arxiv.org/abs/2609.19127) · Best Demo Award, UbiComp 2026
 
 ### What I care about
 
