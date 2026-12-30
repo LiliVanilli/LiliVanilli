@@ -12,12 +12,6 @@ I'm finishing my M.Sc. in Information Systems at the Karlsruhe Institute of Tech
 **Wearables · [EarStreAM](https://github.com/LiliVanilli/app)**
 A meditation app that reads heart rate and HRV from in-ear sensors and adapts to your stress level. I co-developed the EarStreAM app. [Paper](https://arxiv.org/abs/2609.19127) · Best Demo Award, UbiComp 2026
 
-### What I care about
-
-- Models that clinicians can correct, not just accept
-- Evaluation beyond a single score: volumes, uncertainty, bias
-- Saying clearly what did not work
-
 ### Tools
 
 Python · PyTorch · nnU-Net · MLflow · Flutter
